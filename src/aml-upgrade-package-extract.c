@@ -21,10 +21,10 @@ void main (int argc, char **argv) {
   uint64_t file_loc;
   uint64_t file_size;
 
-  if (argc <= 1) {
-    printf("Usage: %s [firmware-file-name]\n", argv[0]);
-    exit (0);
-  }
+  if (argc <= 1) {
+    printf("Usage: %s [firmware-file-name]\n", argv[0]);
+    exit (0);
+  }
 
   fileptr = fopen(argv[1], "rb");
   fseek(fileptr, 0, SEEK_END);
